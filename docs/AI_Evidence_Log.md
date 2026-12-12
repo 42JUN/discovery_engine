@@ -13,7 +13,7 @@ The pilot is directional. After re-weighting, the effective sample of reviews is
 | --- | --- |
 | Discovery engine, live | [https://discoveryengine-by83su7edk79yqbuaadaau.streamlit.app/](https://discoveryengine-by83su7edk79yqbuaadaau.streamlit.app/) |
 | HouseCheck MVP, live | [https://mvphousecheck-amcgjd3fxgj9g2aghsr2zj.streamlit.app/](https://mvphousecheck-amcgjd3fxgj9g2aghsr2zj.streamlit.app/) |
-| This evidence log | [https://02discoveryengine-5zc9qxmadhmwnayuevg2rv.streamlit.app/AI_Evidence_Log](https://02discoveryengine-5zc9qxmadhmwnayuevg2rv.streamlit.app/AI_Evidence_Log) |
+| This evidence log | [https://discoveryengine-by83su7edk79yqbuaadaau.streamlit.app/AI_Evidence_Log](https://discoveryengine-by83su7edk79yqbuaadaau.streamlit.app/AI_Evidence_Log) |
 | Code | In the repository behind each app (`discovery-engine/`, `mvp-housecheck/`) |
 
 ## Sources and volume
